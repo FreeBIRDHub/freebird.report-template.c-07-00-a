@@ -1,0 +1,78 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_to_header.csv",
+      "rows_written": 265,
+      "semantic_type": "cube_structure_item_to_header",
+      "sha256": "ac78996259032a2b72fe26c7c2c65c07ca2153d35ac44691b0bddc76f8fcc366",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_to_header.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_to_table.csv",
+      "rows_written": 1,
+      "semantic_type": "cube_to_table",
+      "sha256": "d107f0104d2ecc372d9ca13a61b759fd868f7824ffbfc9e777051904f332ef50",
+      "source_file": "artefacts/smcubes_artefacts/cube_to_table.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/header.csv",
+      "rows_written": 86,
+      "semantic_type": "header",
+      "sha256": "2082307c19c2cb016d19499ec89f910ee231b9dbde1bdaad236d9983173d001c",
+      "source_file": "artefacts/smcubes_artefacts/header.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/rendering_table.csv",
+      "rows_written": 1,
+      "semantic_type": "rendering_table",
+      "sha256": "8dcb87c66cf537bbcfcd884c6865a46779e14b0dcd0e0645620519320e22f48b",
+      "source_file": "artefacts/smcubes_artefacts/rendering_table.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/table_cell.csv",
+      "rows_written": 1316,
+      "semantic_type": "table_cell",
+      "sha256": "3cf4f7b742cb99030e52fe7c0bf4f244be649408f7b2aaeca095cf75c2928637",
+      "source_file": "artefacts/smcubes_artefacts/table_cell.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/table_header.csv",
+      "rows_written": 86,
+      "semantic_type": "table_header",
+      "sha256": "022da1114e2d6644c2623c5e96c0dcec9e23b5e81b370e3f7f6710d738391712",
+      "source_file": "artefacts/smcubes_artefacts/table_header.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.reference-definitions.c07",
+      "freebird.non-reference-definitions.finrep",
+      "freebird.non-reference-definition-extensions.finrep"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.non-reference-definition-extensions.finrep": "v1.3.0",
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.reference-definitions.c07": "v1.3.0"
+  },
+  "description": "C 07.00.a equity-exposures rendering package.",
+  "module_id": "freebird.report-template.c-07-00-a",
+  "module_type": "non_reference_report_template",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template.c-07-00-a"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}
